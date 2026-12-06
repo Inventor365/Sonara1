@@ -74,7 +74,7 @@ This list is automatically generated from GitHub repository contributor data.
 - [@nxfu](https://github.com/nxfu)
 - [@peledson11](https://github.com/peledson11)
 - [@SHIVANIUM-GIT](https://github.com/SHIVANIUM-GIT)
-- [@steeben](https://github.com/steeben)
+- [@shteeeb](https://github.com/shteeeb)
 - [@yxyydev](https://github.com/yxyydev)
 - [@impin2rex](https://github.com/impin2rex)
 - [@Om-anand-0](https://github.com/Om-anand-0)
